@@ -1,0 +1,191 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+header { background: #0e0d0d; color: #fff; padding: 1rem 2rem; }
+main { max-width: 900px; margin: 2rem auto; background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);}
+h1 { margin-top: 0; }
+.archive-list { list-style: none; padding: 0; }
+.archive-item { border-bottom: 1px solid #eee; padding: 1rem 0; }
+.archive-item:last-child { border-bottom: none; }
+.archive-title { font-size: 1.2rem; font-weight: bold; }
+.archive-meta { color: #888; font-size: 0.9rem; }
+.upload-section { margin-top: 2rem; }
+label { display: block; margin-bottom: 0.5rem; }
+input[type="text"], input[type="file"] { width: 100%; padding: 0.5rem; margin-bottom: 1rem; box-sizing: border-box; }
+button { padding: 0.5rem 1.5rem; background: #222; color: #fff; border: none; border-radius: 4px; cursor: pointer; transition: background 0.2s; }
+button:hover { background: #444; }
+.file-preview { margin-top: 1rem; border: 1px solid #eee; border-radius: 4px; background: #fafafa; padding: 0.5rem; }
+
+/* Add section spacing and headings */
+section { margin-bottom: 2rem; }
+h2 { margin-top: 0; color: #222; }
+
+/* Responsive iframe and images */
+.file-preview iframe, .file-preview img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    border: none;
+    border-radius: 4px;
+}
+
+/* Search bar styling */
+#searchBar {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    box-sizing: border-box;
+    background: #fafafa;
+}
+
+/* expand file */
+.expand-btn {
+    margin-top: 0.5rem;
+    padding: 0.3rem 1rem;
+    background: #0078d4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+.expand-btn:hover {
+    background: #005a9e;
+}
+
+/* Reset some defaults */
+body, h1, h2, p, ul, li, input, button, select, label {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f4f8fc;
+    color: #222;
+    min-height: 100vh;
+}
+
+header {
+    background: #0078d4;
+    color: #fff;
+    padding: 2rem 0 1rem 0;
+    text-align: center;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+main {
+    max-width: 700px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    padding: 2rem;
+}
+
+ul {
+    margin-bottom: 2rem;
+}
+
+ul li a {
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+}
+
+ul li a:hover {
+    background: #e6f0fa;
+    color: #0078d4;
+}
+
+.upload-section {
+    margin-top: 2rem;
+    background: #f4f8fc;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.upload-section h2 {
+    margin-bottom: 1rem;
+    color: #0078d4;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+input[type="text"], select, input[type="file"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #cfd8dc;
+    border-radius: 4px;
+    font-size: 1rem;
+    background: #f8fafc;
+}
+
+button, .expand-btn {
+    background: #0078d4;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover, .expand-btn:hover {
+    background: #005a9e;
+}
+
+progress {
+    height: 18px;
+    border-radius: 8px;
+    background: #e6f0fa;
+    margin-right: 0.5rem;
+}
+
+#progressText {
+    font-weight: bold;
+    color: #0078d4;
+    margin-left: 0.5rem;
+}
+
+@media (max-width: 800px) {
+    main {
+        max-width: 98vw;
+        padding: 1rem;
+    }
+    .upload-section {
+        padding: 1rem;
+    }
+    ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    section[style*="display: flex;"] {
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+    }
+}
+

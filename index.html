@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Archive</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Sangguniang Bayan - Digital Archive</h1>
+        <p>Sangguniang Bayan Urbiztondo digital documents</p>
+    </header>
+    <main>
+        <!-- Navigation Section -->
+        <section>
+            <ul style="display: flex; gap: 1rem; list-style: none; padding: 0; margin: 0; background: #f8f8f8; border-radius: 6px;">
+                <li style="flex: 1;">
+                    <a href="index.html" style="display: block; padding: 0.75rem 1.5rem; text-align: center; color: #222; text-decoration: none; font-weight: bold; border-radius: 6px; transition: background 0.2s;">
+                        Home
+                    </a>
+                </li>
+                <li style="flex: 1;">
+                    <a href="ordinance.html" style="display: block; padding: 0.75rem 1.5rem; text-align: center; color: #0078d4; text-decoration: none; font-weight: bold; border-radius: 6px; transition: background 0.2s;">
+                        Ordinances
+                    </a>
+                </li>
+                <li style="flex: 1;">
+                    <a href="resolution.html" style="display: block; padding: 0.75rem 1.5rem; text-align: center; color: #005a9e; text-decoration: none; font-weight: bold; border-radius: 6px; transition: background 0.2s;">
+                        Resolution
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <h2>Add New Files</h2>
+            <form id="uploadForm" action="/upload" method="POST" enctype="multipart/form-data" autocomplete="off">
+                <label for="type">Type</label>
+                <select id="type" name="type" required style="margin: 1rem 0; display: block;">
+                    <option value="" disabled selected>Select type</option>
+                    <option value="ordinance">Ordinance</option>
+                    <option value="resolution">Resolution</option>
+                </select>
+                <label for="file">File</label>
+                <input type="file" id="file" name="file" required>
+                <button type="submit">Upload</button>
+            </form>
+            <div id="progressContainer" style="display:none; margin-top:1rem;">
+                <label for="progressBar">Uploading:</label>
+                <progress id="progressBar" value="0" max="100" style="width:100%;"></progress>
+                <span id="progressText">0%</span>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

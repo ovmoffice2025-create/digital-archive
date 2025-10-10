@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Archive</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Sangguniang Bayan - Digital Archive</h1>
+        <p>Sangguniang Bayan Urbiztondo digital documents</p>
+    </header>
+    <main>
+
+    <section> 
+        <ul style="display: flex; gap: 1rem; list-style: none; padding: 0; margin: 0; background: #f8f8f8; border-radius: 6px;">
+            <li style="flex: 1;">
+                <a href="index.html" style="display: block; padding: 0.75rem 1.5rem; text-align: center; color: #222; text-decoration: none; font-weight: bold; border-radius: 6px; transition: background 0.2s;">
+                    Home
+                </a>
+            </li>
+            <li style="flex: 1;">
+                <a href="ordinance.html" style="display: block; padding: 0.75rem 1.5rem; text-align: center; color: #0078d4; text-decoration: none; font-weight: bold; border-radius: 6px; transition: background 0.2s;">
+                    Ordinances
+                </a>
+            </li>
+            <li style="flex: 1;">
+                <a href="resolution.html" style="display: block; padding: 0.75rem 1.5rem; text-align: center; color: #005a9e; text-decoration: none; font-weight: bold; border-radius: 6px; transition: background 0.2s;">
+                    Resolution
+                </a>
+            </li>
+        </ul>
+    </section>
+
+<section style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 2rem;">
+    <input type="text" id="searchBar" placeholder="Search files..." style="flex: 1; padding: 0.5rem;">
+    <button id="searchBtn" class="expand-btn">Search</button>
+</section>
+
+    <section>
+        <h2>Latest Ordinance</h2>
+        <div id="latestOrdinance" style="background: #f4f8fc; padding: 1rem; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+            <!-- Latest ordinance file will be loaded automatically by JavaScript -->
+        </div>
+    </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
